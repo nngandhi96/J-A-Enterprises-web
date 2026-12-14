@@ -2023,6 +2023,27 @@ img {
   color: #64748B;
 }
 
+.footer-credit-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  text-align: center;
+  font-size: 0.82rem;
+  color: #94A3B8;
+}
+
+.footer-credit-bar a {
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.footer-credit-bar a:hover {
+  color: var(--gold-vibrant);
+}
+
 /* ==========================================================================
    RESPONSIVE DESIGN (Media Queries)
    ========================================================================== */
